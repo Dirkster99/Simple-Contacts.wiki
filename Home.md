@@ -2,7 +2,7 @@ Welcome to the Simple-Contacts wiki!
 
 Adding categories into VCard:
 
-https://github.com/mangstadt/ez-vcard/blob/53d15f4ee373cf72b0ccd9a289c8395f3951dbb6/src/main/java/ezvcard/property/Categories.java
+https://github.com/mangstadt/ez-vcard/blob/master/src/main/java/ezvcard/property/Categories.java
 
 ```
 VCard vcard = new VCard();
